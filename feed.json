@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "updated": "2026-12-25",
   "trusted_domains": [
     "cellcom.co.il",
@@ -31,7 +31,8 @@
     "max.co.il",
     "payboxapp.com",
     "bitpay.co.il",
-    "elal.com"
+    "elal.com",
+    "clm.co.il"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
