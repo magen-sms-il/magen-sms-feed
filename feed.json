@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "updated": "2026-12-25",
   "trusted_domains": [
     "cellcom.co.il",
@@ -48,5 +48,11 @@
     "ללא בדיקת BDI"
   ],
   "spam_senders": [],
-  "scam_patterns": []
+  "scam_patterns": [],
+  "trusted_senders": [
+    "SONOL",
+    "PtDigital",
+    "Cellcom",
+    "CellcomOTP"
+  ]
 }
