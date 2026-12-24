@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updated": "2026-12-25",
   "trusted_domains": [
     "cellcom.co.il",
@@ -30,10 +30,21 @@
     "cal-online.co.il",
     "max.co.il",
     "payboxapp.com",
-    "bitpay.co.il"
+    "bitpay.co.il",
+    "elal.com"
   ],
-  "blocked_domains": [],
+  "blocked_domains": [
+    "il-post-spam.firebaseapp.com",
+    "il-post-spam.web.app",
+    "document-govil.com",
+    "document-govil.online",
+    "doc26-govil.org",
+    "doc-taxes-govil.org"
+  ],
   "notes": "Agent-maintained feed. Blocked domains must come from a named source (Israel National Cyber Directorate, police, bank/company warning, PhishTank/OpenPhish/URLhaus) with date recorded in feed/CHANGELOG.md.",
-  "spam_keywords": [],
+  "spam_keywords": [
+    "הלוואה מיידית",
+    "ללא בדיקת BDI"
+  ],
   "spam_senders": []
 }
