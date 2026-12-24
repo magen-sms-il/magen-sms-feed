@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "updated": "2026-12-25",
   "trusted_domains": [
     "cellcom.co.il",
@@ -47,5 +47,6 @@
     "הלוואה מיידית",
     "ללא בדיקת BDI"
   ],
-  "spam_senders": []
+  "spam_senders": [],
+  "scam_patterns": []
 }
