@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "updated": "2026-12-25",
   "trusted_domains": [
     "cellcom.co.il",
@@ -42,14 +42,21 @@
     "document-govil.online",
     "doc26-govil.org",
     "doc-taxes-govil.org",
-    "il-israelpost.top"
+    "il-israelpost.top",
+    "kabsoeualgovkil.com"
   ],
   "notes": "Agent-maintained feed. Blocked domains must come from a named source (Israel National Cyber Directorate, police, bank/company warning, PhishTank/OpenPhish/URLhaus) with date recorded in feed/CHANGELOG.md.",
   "spam_keywords": [
     "הלוואה מיידית",
     "ללא בדיקת BDI"
   ],
-  "spam_senders": [],
+  "spam_senders": [
+    "Rabet777",
+    "Rabet777Play",
+    "777 Rab",
+    "Rabbet_777",
+    "Rabet-Play"
+  ],
   "scam_patterns": [
     "{first_name}"
   ],
