@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "updated": "2026-12-25",
   "trusted_domains": [
     "cellcom.co.il",
@@ -32,7 +32,8 @@
     "payboxapp.com",
     "bitpay.co.il",
     "elal.com",
-    "clm.co.il"
+    "clm.co.il",
+    "postil.co.il"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
@@ -40,7 +41,8 @@
     "document-govil.com",
     "document-govil.online",
     "doc26-govil.org",
-    "doc-taxes-govil.org"
+    "doc-taxes-govil.org",
+    "il-israelpost.top"
   ],
   "notes": "Agent-maintained feed. Blocked domains must come from a named source (Israel National Cyber Directorate, police, bank/company warning, PhishTank/OpenPhish/URLhaus) with date recorded in feed/CHANGELOG.md.",
   "spam_keywords": [
@@ -48,7 +50,9 @@
     "ללא בדיקת BDI"
   ],
   "spam_senders": [],
-  "scam_patterns": [],
+  "scam_patterns": [
+    "{first_name}"
+  ],
   "trusted_senders": [
     "SONOL",
     "PtDigital",
