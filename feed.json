@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updated": "2026-12-26",
+  "version": 10,
+  "updated": "2026-12-27",
   "trusted_domains": [
     "cellcom.co.il",
     "sonol.co.il",
@@ -34,7 +34,9 @@
     "elal.com",
     "clm.co.il",
     "postil.co.il",
-    "hotmobile.co.il"
+    "hotmobile.co.il",
+    "we-com.co.il",
+    "yes.co.il"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
