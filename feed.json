@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "updated": "2026-12-25",
+  "version": 9,
+  "updated": "2026-12-26",
   "trusted_domains": [
     "cellcom.co.il",
     "sonol.co.il",
@@ -33,7 +33,8 @@
     "bitpay.co.il",
     "elal.com",
     "clm.co.il",
-    "postil.co.il"
+    "postil.co.il",
+    "hotmobile.co.il"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
@@ -43,7 +44,8 @@
     "doc26-govil.org",
     "doc-taxes-govil.org",
     "il-israelpost.top",
-    "kabsoeualgovkil.com"
+    "kabsoeualgovkil.com",
+    "gov.dichvucong.cc"
   ],
   "notes": "Agent-maintained feed. Blocked domains must come from a named source (Israel National Cyber Directorate, police, bank/company warning, PhishTank/OpenPhish/URLhaus) with date recorded in feed/CHANGELOG.md.",
   "spam_keywords": [
