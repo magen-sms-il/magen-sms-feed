@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "updated": "2026-12-27",
   "trusted_domains": [
     "cellcom.co.il",
@@ -22,6 +22,7 @@
     "kvish6.co.il",
     "iec.co.il",
     "bankleumi.co.il",
+    "leumi.co.il",
     "bankhapoalim.co.il",
     "discountbank.co.il",
     "mizrahi-tefahot.co.il",
