@@ -1,6 +1,6 @@
 {
-  "version": 16,
-  "updated": "2026-12-28",
+  "version": 17,
+  "updated": "2026-12-29",
   "trusted_domains": [
     "cellcom.co.il",
     "sonol.co.il",
@@ -45,7 +45,9 @@
     "bankjerusalem.co.il",
     "onezerobank.com",
     "harel-group.co.il",
-    "migdal.co.il"
+    "migdal.co.il",
+    "egged.co.il",
+    "dan.co.il"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
