@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "updated": "2026-12-28",
   "trusted_domains": [
     "cellcom.co.il",
@@ -43,7 +43,9 @@
     "mercantile.co.il",
     "bank-yahav.co.il",
     "bankjerusalem.co.il",
-    "onezerobank.com"
+    "onezerobank.com",
+    "harel-group.co.il",
+    "migdal.co.il"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
