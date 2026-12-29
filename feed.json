@@ -1,6 +1,6 @@
 {
-  "version": 20,
-  "updated": "2026-12-29",
+  "version": 21,
+  "updated": "2026-12-30",
   "trusted_domains": [
     "cellcom.co.il",
     "sonol.co.il",
@@ -53,7 +53,9 @@
     "clalbit.co.il",
     "clal.co.il",
     "ayalon-ins.co.il",
-    "pango.co.il"
+    "pango.co.il",
+    "shufersal.co.il",
+    "super-pharm.co.il"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
