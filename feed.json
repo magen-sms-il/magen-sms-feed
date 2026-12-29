@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "updated": "2026-12-29",
   "trusted_domains": [
     "cellcom.co.il",
@@ -47,7 +47,9 @@
     "harel-group.co.il",
     "migdal.co.il",
     "egged.co.il",
-    "dan.co.il"
+    "dan.co.il",
+    "menoramivt.co.il",
+    "fnx.co.il"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
