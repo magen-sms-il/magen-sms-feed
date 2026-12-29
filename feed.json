@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "updated": "2026-12-29",
   "trusted_domains": [
     "cellcom.co.il",
@@ -51,7 +51,9 @@
     "menoramivt.co.il",
     "fnx.co.il",
     "clalbit.co.il",
-    "clal.co.il"
+    "clal.co.il",
+    "ayalon-ins.co.il",
+    "pango.co.il"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
