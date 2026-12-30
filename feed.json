@@ -1,6 +1,6 @@
 {
-  "version": 25,
-  "updated": "2026-12-30",
+  "version": 26,
+  "updated": "2026-12-31",
   "trusted_domains": [
     "cellcom.co.il",
     "sonol.co.il",
@@ -61,7 +61,9 @@
     "ivory.co.il",
     "bug.co.il",
     "israir.co.il",
-    "arkia.co.il"
+    "arkia.co.il",
+    "metropoline.com",
+    "superbus.co.il"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
