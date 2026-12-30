@@ -1,5 +1,5 @@
 {
-  "version": 23,
+  "version": 24,
   "updated": "2026-12-30",
   "trusted_domains": [
     "cellcom.co.il",
@@ -57,7 +57,9 @@
     "shufersal.co.il",
     "super-pharm.co.il",
     "rami-levy.co.il",
-    "ksp.co.il"
+    "ksp.co.il",
+    "ivory.co.il",
+    "bug.co.il"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
