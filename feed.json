@@ -1,5 +1,5 @@
 {
-  "version": 22,
+  "version": 23,
   "updated": "2026-12-30",
   "trusted_domains": [
     "cellcom.co.il",
@@ -90,6 +90,7 @@
     "PtDigital",
     "Cellcom",
     "CellcomOTP",
-    "PTeducation"
+    "PTeducation",
+    "PT-GANIM"
   ]
 }
