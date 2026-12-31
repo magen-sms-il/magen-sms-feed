@@ -1,6 +1,6 @@
 {
-  "version": 29,
-  "updated": "2026-12-31",
+  "version": 30,
+  "updated": "2027-01-01",
   "trusted_domains": [
     "cellcom.co.il",
     "sonol.co.il",
@@ -69,7 +69,9 @@
     "nateevexpress.com",
     "tnufa-t.com",
     "ynet.co.il",
-    "walla.co.il"
+    "walla.co.il",
+    "mako.co.il",
+    "globes.co.il"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
