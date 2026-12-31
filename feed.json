@@ -1,5 +1,5 @@
 {
-  "version": 27,
+  "version": 28,
   "updated": "2026-12-31",
   "trusted_domains": [
     "cellcom.co.il",
@@ -65,7 +65,9 @@
     "metropoline.com",
     "superbus.co.il",
     "kavim-t.com",
-    "electra-afikim.co.il"
+    "electra-afikim.co.il",
+    "nateevexpress.com",
+    "tnufa-t.com"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
