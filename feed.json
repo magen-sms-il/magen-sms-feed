@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "updated": "2027-01-01",
   "trusted_domains": [
     "cellcom.co.il",
@@ -75,7 +75,9 @@
     "haaretz.co.il",
     "israelhayom.co.il",
     "maariv.co.il",
-    "jpost.com"
+    "jpost.com",
+    "calcalist.co.il",
+    "themarker.com"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
