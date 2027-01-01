@@ -1,6 +1,6 @@
 {
-  "version": 33,
-  "updated": "2027-01-01",
+  "version": 34,
+  "updated": "2027-01-02",
   "trusted_domains": [
     "cellcom.co.il",
     "sonol.co.il",
@@ -77,7 +77,9 @@
     "maariv.co.il",
     "jpost.com",
     "calcalist.co.il",
-    "themarker.com"
+    "themarker.com",
+    "kan.org.il",
+    "timesofisrael.com"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
