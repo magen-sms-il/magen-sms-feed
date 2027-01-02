@@ -1,5 +1,5 @@
 {
-  "version": 36,
+  "version": 37,
   "updated": "2027-01-02",
   "trusted_domains": [
     "cellcom.co.il",
@@ -83,7 +83,9 @@
     "yad2.co.il",
     "zap.co.il",
     "moovit.com",
-    "waze.com"
+    "waze.com",
+    "sheba.co.il",
+    "tasmc.org.il"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
