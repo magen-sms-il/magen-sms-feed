@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "updated": "2027-01-02",
   "trusted_domains": [
     "cellcom.co.il",
@@ -81,7 +81,9 @@
     "kan.org.il",
     "timesofisrael.com",
     "yad2.co.il",
-    "zap.co.il"
+    "zap.co.il",
+    "moovit.com",
+    "waze.com"
   ],
   "blocked_domains": [
     "il-post-spam.firebaseapp.com",
